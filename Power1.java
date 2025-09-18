@@ -1,0 +1,12 @@
+public class Power1 {
+    public static void main(String[] args) {
+        int base=7;
+        int exp=8;
+        int power=1;
+
+        for(int i=0;i<exp;i++){
+            power =power*base;
+        }
+        System.out.println(power);
+    }
+}
